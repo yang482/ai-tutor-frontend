@@ -1,0 +1,7 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - react-native-enriched-markdown
+  - unrs-resolver

@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "AI 튜터",
+    "slug": "ai-tutor",
+    "version": "1.0.0",
+    "scheme": "aitutor",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "음성 메시지를 녹음하려면 마이크 접근을 허용해 주세요.",
+          "recordAudioAndroid": true,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aitutor.student"
+    },
+    "android": {
+      "package": "com.aitutor.student",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "bundler": "metro"
+    },
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

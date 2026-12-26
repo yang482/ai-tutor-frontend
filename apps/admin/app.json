@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AI 튜터 관리자",
+    "slug": "ai-tutor-admin",
+    "version": "1.0.0",
+    "platforms": ["web"],
+    "plugins": ["expo-router"],
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    }
+  }
+}

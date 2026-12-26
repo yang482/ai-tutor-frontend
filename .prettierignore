@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+build/
+coverage/
+apps/learning/android/
+apps/learning/ios/
+**/expo-env.d.ts
+.idea/
+.vscode/
+.fleet/
+.codex/
+.agents/
+pnpm-lock.yaml
