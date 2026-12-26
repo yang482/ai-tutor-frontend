@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
+  # Expo SDK에 맞춰야 하는 패키지가 많아 npm 정기 업데이트는 끈다. 보안 업데이트 PR은 이 제한과 관계없이 만들어진다.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
